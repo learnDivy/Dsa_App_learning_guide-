@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle Drop Shadow of the Knight -->
+    <path
+        android:fillColor="#80000000"
+        android:pathData="M37,29 C37,29 41,27 47,27 C53,27 63,31 66,38 C68,42 66,51 68,54 C70,57 73,59 74,62 C75,65 74,75 74,75 L39,75 C39,75 37,68 37,65 C37,62 38,58 36,54 C34,50 31,44 32,38 C33,32 37,29 37,29 Z" />
+
+    <!-- Stylized Knight with Cyan to Purple Neon Gradient -->
+    <path
+        android:pathData="M35,27 C35,27 39,25 45,25 C51,25 61,29 64,36 C66,40 64,49 66,52 C68,55 71,57 72,60 C73,63 72,73 72,73 L37,73 C37,73 35,66 35,63 C35,60 36,56 34,52 C32,48 29,42 30,36 C31,30 35,27 35,27 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="35"
+                android:startY="25"
+                android:endX="72"
+                android:endY="73">
+                <item android:offset="0.0" android:color="#00F2FE" /> <!-- Cyber Cyan -->
+                <item android:offset="0.5" android:color="#7F00FF" /> <!-- Electric Purple -->
+                <item android:offset="1.0" android:color="#FF007F" /> <!-- Neon Pink -->
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Sleek inner highlights of the Chess Knight to give it an energetic digital look -->
+    <path
+        android:fillColor="#90FFFFFF"
+        android:pathData="M40,30 C40,30 43,29 46,29 C48,29 52,32 53,35 C54,38 52,44 54,47 C55,49 57,51 58,54 L39,54 C39,54 39,47 38,44 C37,41 38,34 40,30 Z" />
+
+    <!-- Knight's Eye - A bright stellar star spark -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,36 L44,38 L46,39 L44,40 L43,42 L42,40 L40,39 L42,38 Z" />
+
+    <!-- Sparkle Stars in the Constellation Background (Center zone 66dp) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,20 L25,23 L28,24 L25,25 L24,28 L23,25 L20,24 L23,23 Z" />
+    <path
+        android:fillColor="#E0C3FC"
+        android:pathData="M80,18 L81,20 L83,21 L81,22 L80,24 L79,22 L77,21 L79,20 Z" />
+    <path
+        android:fillColor="#80D0C7"
+        android:pathData="M84,48 L85,50 L87,51 L85,52 L84,54 L83,52 L81,51 L83,50 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M22,58 L23,60 L25,61 L23,62 L22,64 L21,62 L19,61 L21,60 Z" />
+
+    <!-- Minor Constellation Dots / Stars -->
+    <path android:fillColor="#80FFFFFF" android:pathData="M18,34 A1.5,1.5 0,1,1 15,34 A1.5,1.5 0,1,1 18,34 Z" />
+    <path android:fillColor="#80FFFFFF" android:pathData="M88,32 A1,1 0,1,1 86,32 A1,1 0,1,1 88,32 Z" />
+    <path android:fillColor="#80FFFFFF" android:pathData="M30,12 A1,1 0,1,1 28,12 A1,1 0,1,1 30,12 Z" />
+    <path android:fillColor="#80FFFFFF" android:pathData="M76,66 A1.5,1.5 0,1,1 73,66 A1.5,1.5 0,1,1 76,66 Z" />
+    <path android:fillColor="#80FFFFFF" android:pathData="M54,16 A1,1 0,1,1 52,16 A1,1 0,1,1 54,16 Z" />
+
+</vector>

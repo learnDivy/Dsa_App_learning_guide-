@@ -1,0 +1,6 @@
+{
+  "name": "Cosmic Gambit",
+  "description": "Study organizer app for Java DSA with a space-themed Chessboard visualizer and a Socratic AI mentor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
